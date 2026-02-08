@@ -1,0 +1,5 @@
+/sfml
+/output
+*.exe
+nim.cfg
+nimble.path
